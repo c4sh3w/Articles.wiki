@@ -1,6 +1,8 @@
 **Do Ábaco ao Smartphone**
 
-Seja bem-vindo(a) ao B1tsG0. Este é o primeiro tópico do nosso blog: A história da Ciência da Computação. Iremos te contar tudo. A evolução dos equipamentos acima: Da construção do primeiro ábaco ao smart phone. 
+![](https://3.bp.blogspot.com/-dgyOIpyU-j8/URgZgsXmUnI/AAAAAAAAAsI/IEVpZWGoNuo/s400/Evolu%C3%A7%C3%A3o.png)
+
+Este é o primeiro tópico deste artigo. A história da Ciência da Computação. Iremos te contar tudo. A evolução dos equipamentos acima: Da construção do primeiro ábaco ao smart phone. 
 
 Como devemos começar essa história complexa? Por onde vamos começar? Pela história da computação? Pela história da informática? Pela história da eletrônica? Pela história da eletricidade? Pela história da matemática?
 
